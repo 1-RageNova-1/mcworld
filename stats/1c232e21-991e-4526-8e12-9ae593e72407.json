@@ -1,0 +1,35 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:damage_blocked_by_shield": 3744,
+      "minecraft:time_since_rest": 1,
+      "minecraft:leave_game": 3,
+      "minecraft:damage_taken": 1723,
+      "minecraft:play_time": 15525,
+      "minecraft:damage_dealt": 221,
+      "minecraft:damage_absorbed": 264,
+      "minecraft:jump": 904,
+      "minecraft:time_since_death": 0,
+      "minecraft:fall_one_cm": 58866,
+      "minecraft:total_world_time": 19068,
+      "minecraft:sneak_time": 7,
+      "minecraft:deaths": 3
+    },
+    "minecraft:picked_up": {
+      "minecraft:netherite_axe": 1,
+      "minecraft:netherite_chestplate": 2,
+      "minecraft:netherite_boots": 2,
+      "minecraft:netherite_sword": 1
+    },
+    "minecraft:used": {
+      "minecraft:golden_apple": 10,
+      "minecraft:splash_potion": 3,
+      "minecraft:shield": 18,
+      "minecraft:netherite_sword": 22
+    },
+    "minecraft:killed_by": {
+      "minecraft:player": 3
+    }
+  },
+  "DataVersion": 4671
+}

@@ -1,0 +1,16 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:splash_potion": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 3038,
+      "minecraft:total_world_time": 3393,
+      "minecraft:leave_game": 1,
+      "minecraft:sneak_time": 3,
+      "minecraft:play_time": 3038,
+      "minecraft:time_since_death": 3038
+    }
+  },
+  "DataVersion": 4671
+}

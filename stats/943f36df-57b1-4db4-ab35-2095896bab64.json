@@ -1,0 +1,50 @@
+{
+  "stats": {
+    "minecraft:dropped": {
+      "npcstudio:npc_wand": 3
+    },
+    "minecraft:picked_up": {
+      "minecraft:red_shulker_box": 1,
+      "minecraft:string": 3,
+      "minecraft:netherite_leggings": 1,
+      "minecraft:netherite_chestplate": 1,
+      "minecraft:netherite_helmet": 1,
+      "minecraft:netherite_boots": 1
+    },
+    "minecraft:used": {
+      "minecraft:grass_block": 6,
+      "minecraft:red_shulker_box": 1,
+      "minecraft:golden_apple": 3,
+      "npcstudio:npc_wand": 5,
+      "minecraft:splash_potion": 72,
+      "minecraft:shield": 4,
+      "minecraft:netherite_sword": 12,
+      "minecraft:netherite_axe": 6,
+      "npcstudio:npc_stamp": 38
+    },
+    "minecraft:custom": {
+      "minecraft:damage_blocked_by_shield": 824,
+      "minecraft:time_since_rest": 108425,
+      "minecraft:walk_one_cm": 38138,
+      "minecraft:leave_game": 4,
+      "minecraft:walk_under_water_one_cm": 7,
+      "minecraft:damage_taken": 427,
+      "minecraft:damage_dealt": 132,
+      "minecraft:play_time": 108425,
+      "minecraft:damage_absorbed": 79,
+      "minecraft:open_shulker_box": 1,
+      "minecraft:jump": 136,
+      "minecraft:time_since_death": 108425,
+      "minecraft:drop": 3,
+      "minecraft:sprint_one_cm": 16469,
+      "minecraft:fall_one_cm": 1623,
+      "minecraft:swim_one_cm": 1,
+      "minecraft:total_world_time": 108425,
+      "minecraft:fly_one_cm": 865269,
+      "minecraft:walk_on_water_one_cm": 15,
+      "minecraft:crouch_one_cm": 48,
+      "minecraft:sneak_time": 1151
+    }
+  },
+  "DataVersion": 4671
+}

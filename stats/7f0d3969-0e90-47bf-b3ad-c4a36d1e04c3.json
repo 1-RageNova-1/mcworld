@@ -1,0 +1,26 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:water_bucket": 1,
+      "minecraft:wheat_seeds": 3
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 1,
+      "minecraft:fall_one_cm": 2068,
+      "minecraft:total_world_time": 3128,
+      "minecraft:leave_game": 1,
+      "minecraft:damage_taken": 226,
+      "minecraft:sneak_time": 11,
+      "minecraft:play_time": 2753,
+      "minecraft:damage_dealt": 19,
+      "minecraft:deaths": 1,
+      "minecraft:jump": 135,
+      "minecraft:time_since_death": 0
+    },
+    "minecraft:used": {
+      "minecraft:splash_potion": 2,
+      "minecraft:netherite_sword": 3
+    }
+  },
+  "DataVersion": 4671
+}

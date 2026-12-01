@@ -1,0 +1,10 @@
+execute if score #null_count sim_cfg matches 10 run vexbot team The_NULLJ massspawn 9 The_NULLJ 12554890.90 256.00 754.41
+execute if score #null_count sim_cfg matches 20 run vexbot team The_NULLJ massspawn 19 The_NULLJ 12554890.90 256.00 754.41
+execute if score #null_count sim_cfg matches 30 run vexbot team The_NULLJ massspawn 29 The_NULLJ 12554890.90 256.00 754.41
+execute if score #null_count sim_cfg matches 40 run vexbot team The_NULLJ massspawn 39 The_NULLJ 12554890.90 256.00 754.41
+execute if score #null_count sim_cfg matches 50 run vexbot team The_NULLJ massspawn 49 The_NULLJ 12554890.90 256.00 754.41
+execute if score #null_count sim_cfg matches 60 run vexbot team The_NULLJ massspawn 59 The_NULLJ 12554890.90 256.00 754.41
+execute if score #null_count sim_cfg matches 70 run vexbot team The_NULLJ massspawn 69 The_NULLJ 12554890.90 256.00 754.41
+execute if score #null_count sim_cfg matches 80 run vexbot team The_NULLJ massspawn 79 The_NULLJ 12554890.90 256.00 754.41
+execute if score #null_count sim_cfg matches 90 run vexbot team The_NULLJ massspawn 89 The_NULLJ 12554890.90 256.00 754.41
+execute if score #null_count sim_cfg matches 100 run vexbot team The_NULLJ massspawn 99 The_NULLJ 12554890.90 256.00 754.41

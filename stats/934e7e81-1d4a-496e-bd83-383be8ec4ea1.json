@@ -1,0 +1,21 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:splash_potion": 2,
+      "minecraft:netherite_sword": 2
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 1346,
+      "minecraft:fall_one_cm": 452,
+      "minecraft:total_world_time": 1347,
+      "minecraft:leave_game": 1,
+      "minecraft:damage_taken": 16,
+      "minecraft:sneak_time": 4,
+      "minecraft:play_time": 1346,
+      "minecraft:damage_dealt": 32,
+      "minecraft:jump": 18,
+      "minecraft:time_since_death": 1346
+    }
+  },
+  "DataVersion": 4671
+}

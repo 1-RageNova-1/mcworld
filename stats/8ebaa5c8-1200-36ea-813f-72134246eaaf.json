@@ -1,0 +1,27 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:splash_potion": 2,
+      "minecraft:shield": 1,
+      "minecraft:totem_of_undying": 2,
+      "minecraft:enchanted_golden_apple": 2
+    },
+    "minecraft:custom": {
+      "minecraft:damage_resisted": 186,
+      "minecraft:time_since_rest": 1,
+      "minecraft:fall_one_cm": 265,
+      "minecraft:total_world_time": 202,
+      "minecraft:leave_game": 1,
+      "minecraft:damage_taken": 614,
+      "minecraft:sneak_time": 4,
+      "minecraft:play_time": 202,
+      "minecraft:damage_absorbed": 240,
+      "minecraft:deaths": 1,
+      "minecraft:time_since_death": 0
+    },
+    "minecraft:killed_by": {
+      "minecraft:player": 1
+    }
+  },
+  "DataVersion": 4671
+}

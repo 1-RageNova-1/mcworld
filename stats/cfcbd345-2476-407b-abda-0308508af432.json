@@ -1,0 +1,24 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 5191,
+      "minecraft:fall_one_cm": 10250,
+      "minecraft:total_world_time": 5954,
+      "minecraft:leave_game": 3,
+      "minecraft:damage_taken": 148,
+      "minecraft:sneak_time": 5,
+      "minecraft:play_time": 5191,
+      "minecraft:jump": 346,
+      "minecraft:time_since_death": 5191
+    },
+    "minecraft:used": {
+      "minecraft:golden_apple": 2,
+      "minecraft:splash_potion": 3
+    },
+    "minecraft:picked_up": {
+      "minecraft:netherite_helmet": 1,
+      "minecraft:golden_apple": 64
+    }
+  },
+  "DataVersion": 4671
+}

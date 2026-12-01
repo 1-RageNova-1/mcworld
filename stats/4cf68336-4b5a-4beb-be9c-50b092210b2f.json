@@ -1,0 +1,35 @@
+{
+  "stats": {
+    "minecraft:dropped": {
+      "minecraft:shield": 1,
+      "minecraft:netherite_chestplate": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:shield": 1,
+      "minecraft:netherite_chestplate": 1
+    },
+    "minecraft:used": {
+      "minecraft:acacia_button": 1,
+      "minecraft:sticky_piston": 4,
+      "npcstudio:npc_wand": 6,
+      "minecraft:observer": 7,
+      "minecraft:end_rod": 4,
+      "minecraft:oak_log": 3
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 3313,
+      "minecraft:time_since_rest": 38074,
+      "minecraft:walk_one_cm": 6097,
+      "minecraft:total_world_time": 38074,
+      "minecraft:leave_game": 5,
+      "minecraft:fly_one_cm": 936580,
+      "minecraft:crouch_one_cm": 113,
+      "minecraft:sneak_time": 895,
+      "minecraft:play_time": 38074,
+      "minecraft:jump": 16,
+      "minecraft:time_since_death": 38074,
+      "minecraft:drop": 2
+    }
+  },
+  "DataVersion": 4671
+}

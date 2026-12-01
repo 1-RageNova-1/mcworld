@@ -1,0 +1,6 @@
+{
+  "values": [
+    "unstablesmp:load",
+    "unstablesmp:spawn_bots/load"
+  ]
+}

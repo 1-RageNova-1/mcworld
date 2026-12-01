@@ -1,0 +1,18 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:shield": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 1405,
+      "minecraft:fall_one_cm": 1071,
+      "minecraft:total_world_time": 4637,
+      "minecraft:leave_game": 1,
+      "minecraft:damage_taken": 20,
+      "minecraft:play_time": 1405,
+      "minecraft:jump": 28,
+      "minecraft:time_since_death": 1405
+    }
+  },
+  "DataVersion": 4671
+}

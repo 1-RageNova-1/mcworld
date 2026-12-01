@@ -1,0 +1,71 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:damage_resisted": 139831,
+      "minecraft:damage_blocked_by_shield": 91804,
+      "minecraft:time_since_rest": 5845,
+      "minecraft:leave_game": 54,
+      "minecraft:damage_taken": 29176,
+      "minecraft:play_time": 289984,
+      "minecraft:damage_dealt": 3698,
+      "minecraft:damage_absorbed": 5821,
+      "minecraft:jump": 24809,
+      "minecraft:time_since_death": 5845,
+      "minecraft:fall_one_cm": 811943,
+      "minecraft:total_world_time": 389836,
+      "minecraft:sneak_time": 242,
+      "minecraft:deaths": 20
+    },
+    "minecraft:picked_up": {
+      "minecraft:netherite_axe": 1,
+      "minecraft:oak_planks": 17,
+      "minecraft:stone": 4,
+      "minecraft:netherite_chestplate": 2,
+      "minecraft:wind_charge": 1,
+      "minecraft:string": 29,
+      "minecraft:grass_block": 1,
+      "minecraft:dandelion": 1,
+      "minecraft:wheat_seeds": 1,
+      "minecraft:shield": 2,
+      "minecraft:splash_potion": 1,
+      "minecraft:netherite_helmet": 5,
+      "minecraft:golden_apple": 126
+    },
+    "minecraft:mined": {
+      "minecraft:short_grass": 3,
+      "minecraft:tall_grass": 1,
+      "minecraft:black_shulker_box": 675,
+      "minecraft:oak_log": 1,
+      "minecraft:grass_block": 3,
+      "minecraft:stone": 4
+    },
+    "minecraft:used": {
+      "minecraft:wind_charge": 598,
+      "minecraft:shield": 537,
+      "minecraft:netherite_sword": 396,
+      "minecraft:cobweb": 88,
+      "minecraft:netherite_axe": 2,
+      "minecraft:mace": 25,
+      "minecraft:golden_carrot": 35,
+      "minecraft:golden_apple": 37,
+      "minecraft:water_bucket": 73,
+      "minecraft:experience_bottle": 525,
+      "minecraft:bucket": 113,
+      "minecraft:splash_potion": 62,
+      "minecraft:enchanted_golden_apple": 40,
+      "minecraft:totem_of_undying": 16,
+      "minecraft:netherite_pickaxe": 682,
+      "minecraft:ender_pearl": 351
+    },
+    "minecraft:broken": {
+      "minecraft:shield": 6,
+      "minecraft:netherite_chestplate": 1,
+      "minecraft:netherite_helmet": 1,
+      "minecraft:netherite_boots": 1
+    },
+    "minecraft:killed_by": {
+      "minecraft:player": 14
+    }
+  },
+  "DataVersion": 4671
+}

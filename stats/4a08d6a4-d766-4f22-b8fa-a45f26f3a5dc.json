@@ -1,0 +1,38 @@
+{
+  "stats": {
+    "minecraft:mined": {
+      "minecraft:black_shulker_box": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:ender_chest": 3,
+      "minecraft:ender_pearl": 16,
+      "minecraft:black_shulker_box": 1,
+      "minecraft:experience_bottle": 86,
+      "minecraft:obsidian": 64,
+      "minecraft:netherite_helmet": 1,
+      "minecraft:netherite_boots": 1
+    },
+    "minecraft:used": {
+      "minecraft:golden_apple": 7,
+      "minecraft:experience_bottle": 35,
+      "minecraft:splash_potion": 6,
+      "minecraft:shield": 1,
+      "minecraft:netherite_sword": 6,
+      "minecraft:ender_pearl": 3
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 27437,
+      "minecraft:fall_one_cm": 29427,
+      "minecraft:total_world_time": 35953,
+      "minecraft:leave_game": 2,
+      "minecraft:damage_taken": 535,
+      "minecraft:damage_dealt": 81,
+      "minecraft:sneak_time": 14,
+      "minecraft:play_time": 27437,
+      "minecraft:damage_absorbed": 97,
+      "minecraft:jump": 615,
+      "minecraft:time_since_death": 27437
+    }
+  },
+  "DataVersion": 4671
+}

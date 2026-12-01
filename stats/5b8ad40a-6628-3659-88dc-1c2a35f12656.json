@@ -1,0 +1,46 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 7196,
+      "minecraft:fall_one_cm": 3392,
+      "minecraft:total_world_time": 10392,
+      "minecraft:leave_game": 1,
+      "minecraft:damage_taken": 108,
+      "minecraft:damage_dealt": 0,
+      "minecraft:sneak_time": 8,
+      "minecraft:play_time": 7196,
+      "minecraft:jump": 261,
+      "minecraft:time_since_death": 7196
+    },
+    "minecraft:picked_up": {
+      "minecraft:netherite_axe": 1,
+      "minecraft:ender_chest": 3,
+      "minecraft:enchanted_book": 1,
+      "minecraft:black_shulker_box": 1,
+      "minecraft:experience_bottle": 189,
+      "minecraft:breeze_rod": 64,
+      "minecraft:netherite_chestplate": 1,
+      "minecraft:netherite_boots": 1,
+      "minecraft:wind_charge": 64,
+      "minecraft:ender_pearl": 23,
+      "minecraft:netherite_pickaxe": 1,
+      "minecraft:obsidian": 64,
+      "minecraft:netherite_leggings": 1,
+      "minecraft:chorus_fruit": 64,
+      "minecraft:shield": 1,
+      "minecraft:tnt": 64,
+      "minecraft:elytra": 1,
+      "minecraft:netherite_helmet": 2,
+      "minecraft:golden_apple": 190,
+      "minecraft:netherite_sword": 1
+    },
+    "minecraft:used": {
+      "minecraft:golden_apple": 2,
+      "minecraft:splash_potion": 4,
+      "minecraft:shield": 1,
+      "minecraft:netherite_sword": 1,
+      "minecraft:ender_pearl": 5
+    }
+  },
+  "DataVersion": 4671
+}

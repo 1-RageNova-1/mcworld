@@ -1,0 +1,22 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:wind_charge": 1,
+      "minecraft:splash_potion": 3
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 1032,
+      "minecraft:fall_one_cm": 845,
+      "minecraft:total_world_time": 14307,
+      "minecraft:leave_game": 1,
+      "minecraft:sneak_time": 5,
+      "minecraft:play_time": 1032,
+      "minecraft:jump": 60,
+      "minecraft:time_since_death": 1032
+    },
+    "minecraft:picked_up": {
+      "minecraft:wind_charge": 5
+    }
+  },
+  "DataVersion": 4671
+}

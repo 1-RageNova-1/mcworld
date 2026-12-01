@@ -1,0 +1,28 @@
+{
+  "stats": {
+    "minecraft:mined": {
+      "minecraft:tall_grass": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:golden_apple": 64
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 1,
+      "minecraft:fall_one_cm": 18655,
+      "minecraft:total_world_time": 2582,
+      "minecraft:leave_game": 1,
+      "minecraft:damage_taken": 651,
+      "minecraft:sneak_time": 3,
+      "minecraft:play_time": 2581,
+      "minecraft:damage_dealt": 32,
+      "minecraft:deaths": 1,
+      "minecraft:jump": 133,
+      "minecraft:time_since_death": 0
+    },
+    "minecraft:used": {
+      "minecraft:splash_potion": 1,
+      "minecraft:netherite_sword": 4
+    }
+  },
+  "DataVersion": 4671
+}

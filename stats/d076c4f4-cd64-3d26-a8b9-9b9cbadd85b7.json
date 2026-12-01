@@ -1,0 +1,23 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 2021,
+      "minecraft:fall_one_cm": 1275,
+      "minecraft:total_world_time": 2021,
+      "minecraft:leave_game": 1,
+      "minecraft:damage_taken": 38,
+      "minecraft:play_time": 2021,
+      "minecraft:damage_dealt": 20,
+      "minecraft:jump": 67,
+      "minecraft:time_since_death": 2021
+    },
+    "minecraft:used": {
+      "minecraft:shield": 1,
+      "minecraft:netherite_sword": 2
+    },
+    "minecraft:picked_up": {
+      "minecraft:golden_apple": 64
+    }
+  },
+  "DataVersion": 4671
+}

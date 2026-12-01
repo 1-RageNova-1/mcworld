@@ -1,0 +1,24 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:damage_blocked_by_shield": 162,
+      "minecraft:time_since_rest": 2386,
+      "minecraft:total_world_time": 4541,
+      "minecraft:leave_game": 3,
+      "minecraft:damage_taken": 233,
+      "minecraft:sneak_time": 5,
+      "minecraft:play_time": 3924,
+      "minecraft:deaths": 1,
+      "minecraft:jump": 116,
+      "minecraft:time_since_death": 2385
+    },
+    "minecraft:used": {
+      "minecraft:splash_potion": 3,
+      "minecraft:shield": 2
+    },
+    "minecraft:killed_by": {
+      "minecraft:player": 1
+    }
+  },
+  "DataVersion": 4671
+}

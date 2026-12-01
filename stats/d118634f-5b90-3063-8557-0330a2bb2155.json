@@ -1,0 +1,30 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 8636,
+      "minecraft:fall_one_cm": 1064,
+      "minecraft:total_world_time": 16121,
+      "minecraft:leave_game": 1,
+      "minecraft:damage_taken": 39,
+      "minecraft:sneak_time": 5,
+      "minecraft:play_time": 8636,
+      "minecraft:damage_dealt": 23,
+      "minecraft:jump": 244,
+      "minecraft:time_since_death": 8636
+    },
+    "minecraft:picked_up": {
+      "minecraft:wind_charge": 64,
+      "minecraft:netherite_pickaxe": 1,
+      "minecraft:gray_shulker_box": 1
+    },
+    "minecraft:mined": {
+      "minecraft:gray_shulker_box": 2
+    },
+    "minecraft:used": {
+      "minecraft:splash_potion": 3,
+      "minecraft:netherite_sword": 3,
+      "minecraft:netherite_pickaxe": 2
+    }
+  },
+  "DataVersion": 4671
+}

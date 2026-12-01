@@ -1,0 +1,87 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:wind_charge": 320,
+      "minecraft:shield": 38,
+      "minecraft:netherite_sword": 42,
+      "minecraft:netherite_axe": 29,
+      "minecraft:mace": 292,
+      "minecraft:golden_apple": 3,
+      "minecraft:elytra": 97,
+      "minecraft:experience_bottle": 256,
+      "minecraft:netherite_boots": 1,
+      "minecraft:splash_potion": 14,
+      "minecraft:netherite_leggings": 1,
+      "minecraft:netherite_chestplate": 98,
+      "minecraft:enchanted_golden_apple": 34,
+      "minecraft:totem_of_undying": 2,
+      "minecraft:oak_planks": 107,
+      "minecraft:netherite_spear": 8,
+      "minecraft:ender_pearl": 32,
+      "minecraft:fishing_rod": 2
+    },
+    "minecraft:picked_up": {
+      "minecraft:netherite_axe": 4,
+      "minecraft:black_shulker_box": 1,
+      "minecraft:netherite_chestplate": 5,
+      "minecraft:bow": 1,
+      "minecraft:netherite_boots": 2,
+      "minecraft:wind_charge": 62,
+      "minecraft:netherite_pickaxe": 1,
+      "minecraft:grass_block": 1,
+      "minecraft:netherite_leggings": 3,
+      "minecraft:shield": 1,
+      "minecraft:splash_potion": 9,
+      "minecraft:netherite_helmet": 1,
+      "minecraft:golden_apple": 183,
+      "minecraft:netherite_sword": 1
+    },
+    "minecraft:mined": {
+      "minecraft:short_grass": 19
+    },
+    "minecraft:killed": {
+      "minecraft:player": 30
+    },
+    "minecraft:custom": {
+      "minecraft:damage_resisted": 8678,
+      "minecraft:damage_blocked_by_shield": 3818,
+      "minecraft:time_since_rest": 36622,
+      "minecraft:walk_one_cm": 35978,
+      "minecraft:leave_game": 3,
+      "minecraft:damage_taken": 5977,
+      "minecraft:play_time": 36622,
+      "minecraft:damage_dealt": 14753,
+      "minecraft:open_shulker_box": 1,
+      "minecraft:damage_absorbed": 5132,
+      "minecraft:jump": 603,
+      "minecraft:time_since_death": 36622,
+      "minecraft:aviate_one_cm": 126543,
+      "minecraft:drop": 9,
+      "minecraft:sprint_one_cm": 40710,
+      "minecraft:fall_one_cm": 297364,
+      "minecraft:total_world_time": 36622,
+      "minecraft:fly_one_cm": 124895,
+      "minecraft:walk_on_water_one_cm": 86,
+      "minecraft:crouch_one_cm": 2865,
+      "minecraft:sneak_time": 1407,
+      "minecraft:player_kills": 31
+    },
+    "minecraft:broken": {
+      "minecraft:fishing_rod": 1
+    },
+    "minecraft:crafted": {
+      "minecraft:wind_charge": 256,
+      "minecraft:oak_planks": 124
+    },
+    "minecraft:dropped": {
+      "minecraft:fishing_rod": 3,
+      "minecraft:oak_planks": 17,
+      "minecraft:splash_potion": 1,
+      "minecraft:netherite_boots": 1,
+      "minecraft:netherite_leggings": 1,
+      "minecraft:shield": 1,
+      "minecraft:netherite_chestplate": 1
+    }
+  },
+  "DataVersion": 4671
+}

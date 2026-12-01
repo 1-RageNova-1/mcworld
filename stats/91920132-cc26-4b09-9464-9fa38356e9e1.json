@@ -1,0 +1,62 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:wind_charge": 154,
+      "minecraft:shield": 57,
+      "minecraft:netherite_sword": 73,
+      "minecraft:cobweb": 33,
+      "minecraft:netherite_axe": 1,
+      "minecraft:mace": 94,
+      "minecraft:water_bucket": 3,
+      "minecraft:bucket": 11,
+      "minecraft:splash_potion": 37,
+      "minecraft:totem_of_undying": 13,
+      "minecraft:enchanted_golden_apple": 23,
+      "minecraft:netherite_pickaxe": 2,
+      "minecraft:ender_pearl": 26,
+      "minecraft:netherite_spear": 23
+    },
+    "minecraft:killed_by": {
+      "minecraft:player": 5
+    },
+    "minecraft:custom": {
+      "minecraft:damage_resisted": 5325,
+      "minecraft:damage_blocked_by_shield": 11287,
+      "minecraft:time_since_rest": 1,
+      "minecraft:leave_game": 7,
+      "minecraft:damage_taken": 6187,
+      "minecraft:damage_dealt": 4837,
+      "minecraft:play_time": 25843,
+      "minecraft:damage_absorbed": 3676,
+      "minecraft:jump": 544,
+      "minecraft:time_since_death": 0,
+      "minecraft:fall_one_cm": 151595,
+      "minecraft:total_world_time": 25996,
+      "minecraft:sneak_time": 424,
+      "minecraft:deaths": 6
+    },
+    "minecraft:mined": {
+      "minecraft:black_shulker_box": 2
+    },
+    "minecraft:picked_up": {
+      "minecraft:dirt": 16,
+      "minecraft:black_shulker_box": 1,
+      "minecraft:experience_bottle": 128,
+      "minecraft:cobblestone": 88,
+      "minecraft:cobweb": 62,
+      "minecraft:quartz_slab": 1,
+      "minecraft:salmon_bucket": 1,
+      "minecraft:andesite": 3,
+      "minecraft:wind_charge": 60,
+      "minecraft:enchanted_golden_apple": 4,
+      "minecraft:coal": 1,
+      "minecraft:string": 3,
+      "minecraft:shield": 1,
+      "minecraft:splash_potion": 1,
+      "minecraft:piston": 4,
+      "minecraft:golden_carrot": 57,
+      "minecraft:golden_apple": 64
+    }
+  },
+  "DataVersion": 4671
+}
